@@ -1,0 +1,7 @@
+interface:
+  display_name: "Astro Slides 天体物理文献汇报"
+  short_description: "Create presentations with the Astro Slides 天体物理文献汇报 template"
+  icon_large: "./assets/preview.png"
+  default_prompt: "Use $artifact-template-astro-slides to create a presentation with this template."
+policy:
+  allow_implicit_invocation: true
